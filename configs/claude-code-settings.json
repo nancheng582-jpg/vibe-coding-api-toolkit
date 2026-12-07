@@ -1,0 +1,6 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "https://jingtool.xyz",
+    "ANTHROPIC_AUTH_TOKEN": "sk-your-api-key"
+  }
+}

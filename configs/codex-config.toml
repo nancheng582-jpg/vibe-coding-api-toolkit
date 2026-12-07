@@ -1,0 +1,11 @@
+# Example Codex CLI configuration (~/.codex/config.toml)
+# Replace base_url with your preferred OpenAI Responses-compatible gateway if needed.
+
+model_provider = "jingtool"
+model = "gpt-6.2-astra"
+
+[model_providers.jingtool]
+name = "JingTool Unified Gateway"
+base_url = "https://jingtool.xyz/v1"
+wire_api = "responses"
+env_key = "OPENAI_API_KEY"
